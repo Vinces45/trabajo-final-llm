@@ -1,0 +1,11 @@
+id,categoria,k,tools_usadas,acierto_tool,cita_ok,contenido_ok,latencia_s,tokens_in,tokens_out
+Q01,rag_gastronomia,4,buscar_en_guia_tenerife,True,True,True,4.45,2290,238
+Q02,rag_sur,4,buscar_en_guia_tenerife,True,True,True,3.32,1955,302
+Q03,rag_norte,4,buscar_en_guia_tenerife,True,True,True,7.29,2096,370
+Q04,rag_norte,4,buscar_en_guia_tenerife,True,True,True,5.08,2160,164
+Q05,rag_sur,4,buscar_en_guia_tenerife,True,True,True,1.12,1921,94
+Q06,combinada,4,"buscar_en_guia_tenerife, get_weather",True,True,True,6.56,2065,452
+Q07,clima_valido,4,get_weather,True,True,True,39.02,1421,110
+Q08,clima_error,4,get_weather,True,True,True,6.1,1403,99
+Q09,fuera_dominio,4,Ninguna,True,True,True,1.89,647,84
+Q10,saludo,4,Ninguna,True,True,True,1.22,647,126

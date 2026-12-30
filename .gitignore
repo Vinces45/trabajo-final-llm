@@ -224,3 +224,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Proyecto Tenerife: ignorar base vectorial local pero incluir el log de auditoría
+vectorstore/
+!logs/tool_calls.log
